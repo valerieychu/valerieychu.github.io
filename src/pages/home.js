@@ -23,6 +23,8 @@ import aetchome from '../images/aetchome.png';
 import thewrongstalker from '../images/thewrongstalker.png';
 import m7newssentiment from '../images/m7newssentiment.png';
 import flickr8k from '../images/flickr8k.png';
+import emg2qwertydataset from '../images/emg2qwertydataset.png';
+import revibeframework from '../images/revibeframework.png';
 
 const Home = () => {
   return (
@@ -191,6 +193,16 @@ const Home = () => {
           viewProjectUrl='https://github.com/valerieychu/flickr8k-image-captioning'
         />
         <ProjectCard
+          image={emg2qwertydataset}
+          alt='A dataset of surface electromyography (sEMG) recordings while touch typing on a QWERTY keyboard with ground-truth, benchmarks and baselines.'
+          hed='Keystroke Prediction from sEMG Signals'
+          subhed='UCLA ECE 247A: Neural Networks and Deep Learning'
+          description='Compared decoding, data augmentation, and ablation testing results to investigate deep learning architectures for decoding surface electromyography (sEMG) signals into QWERTY keystrokes.'
+          skills='PyTorch, Machine learning, Deep learning'
+          // learnMoreUrl='/work/image-captioning-project'
+          viewProjectUrl='https://github.com/valerieychu/emg2qwerty/blob/main/247A_NNDL_Final_Report.pdf'
+        />
+        <ProjectCard
           videoSrc='/scoreboard-component.mp4'
           alt='A video demonstration of the scoreboard component.'
           hed='Scoreboard Project'
@@ -218,6 +230,16 @@ const Home = () => {
           skills='Python, SQL, GitLab, Adobe InDesign, Figma, Dash Mantine Components, Photoshop'
           learnMoreUrl='/work/nasa-lead-capture-forms'
           viewProjectUrl='https://adapt-public.aetc.appdat.jsc.nasa.gov/come-test-with-us'
+        />
+        <ProjectCard
+          image={revibeframework}
+          alt='A visual overview of the revibe framework.'
+          hed='Mad Libs: A Revibing Framework'
+          subhed='UCLA CS 269: Current Topics in AI: Communication with Computers'
+          description='A step-by-step guide for "revibing" HCI findings papers. Inspired by Adar et al., we propose a prompting framework that allows a reviewer to revibe a paper’s code: reimplementing model experiments directly from research papers, with the aim of increasing understanding of what happens within the black box between methodology and findings.'
+          skills='Human-centered computing, Human-centered interaction, Web development, React'
+          learnMoreUrl='https://github.com/valerieychu/revibe-framework/blob/main/CS_269_Final_Report.pdf'
+          viewProjectUrl='https://valerieychu.github.io/revibe-framework/'
         />
         <ProjectCard
           image={valeriemirror}
